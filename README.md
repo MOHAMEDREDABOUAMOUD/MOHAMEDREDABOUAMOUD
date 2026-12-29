@@ -59,7 +59,7 @@ I've completed my **engineering studies at ENSIIE, France**, with a focus on sof
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 
 ### AI & data
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
 <img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=for-the-badge" alt="ChromaDB" />
 <img src="https://img.shields.io/badge/RAG-Local_AI-0F766E?style=for-the-badge" alt="Retrieval-Augmented Generation" />
 <img src="https://img.shields.io/badge/LM_Studio-Local_LLMs-334155?style=for-the-badge" alt="LM Studio" />
