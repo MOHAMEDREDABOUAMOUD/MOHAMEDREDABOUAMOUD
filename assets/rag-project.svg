@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#1e293b"/></linearGradient><linearGradient id="a"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect width="900" height="420" rx="22" fill="url(#b)"/><g stroke="#334155" opacity=".5"><path d="M0 70H900M0 140H900M0 210H900M0 280H900M0 350H900"/></g>
+<text x="42" y="52" fill="#e2e8f0" font-family="Arial" font-size="25" font-weight="700">RAG DÉCONNECTÉ</text><text x="42" y="82" fill="#94a3b8" font-family="Arial" font-size="14">PRIVATE DOCUMENT Q&amp;A · FULLY LOCAL PIPELINE</text>
+<g font-family="Arial" text-anchor="middle">
+ <rect x="42" y="145" width="150" height="118" rx="14" fill="#172554" stroke="#38bdf8"/><text x="117" y="188" fill="#bae6fd" font-size="17" font-weight="700">PDF files</text><text x="117" y="216" fill="#94a3b8" font-size="13">Local documents</text><text x="117" y="238" fill="#94a3b8" font-size="12">No cloud upload</text>
+ <rect x="250" y="145" width="150" height="118" rx="14" fill="#1e1b4b" stroke="#818cf8"/><text x="325" y="188" fill="#c7d2fe" font-size="17" font-weight="700">Chunking</text><text x="325" y="216" fill="#94a3b8" font-size="13">Semantic splits</text><text x="325" y="238" fill="#94a3b8" font-size="12">Context windows</text>
+ <rect x="458" y="145" width="150" height="118" rx="14" fill="#312e81" stroke="#a78bfa"/><text x="533" y="188" fill="#ddd6fe" font-size="17" font-weight="700">ChromaDB</text><text x="533" y="216" fill="#c4b5fd" font-size="13">Vector retrieval</text><text x="533" y="238" fill="#c4b5fd" font-size="12">Neighbor context</text>
+ <rect x="666" y="145" width="192" height="118" rx="14" fill="#164e63" stroke="#22d3ee"/><text x="762" y="188" fill="#cffafe" font-size="17" font-weight="700">Local LLM</text><text x="762" y="216" fill="#a5f3fc" font-size="13">Qwen 2.5 · LM Studio</text><text x="762" y="238" fill="#a5f3fc" font-size="12">Grounded answers</text>
+</g>
+<g stroke="url(#a)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M192 204H244m-8-7 8 7-8 7M400 204H452m-8-7 8 7-8 7M608 204H660m-8-7 8 7-8 7"/></g>
+<text x="42" y="330" fill="#cbd5e1" font-family="Arial" font-size="15">Python  /  LangChain  /  ChromaDB  /  all-MiniLM-L6-v2  /  Qwen 2.5  /  LM Studio</text>
+<text x="42" y="372" fill="#64748b" font-family="monospace" font-size="12">DOCUMENTS STAY ON THE MACHINE · RETRIEVAL + GENERATION</text>
+</svg>
