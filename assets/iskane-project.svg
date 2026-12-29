@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#202b3d"/></linearGradient><linearGradient id="c"><stop stop-color="#34d399"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect width="900" height="420" rx="22" fill="url(#b)"/><text x="42" y="52" fill="#f8fafc" font-family="Arial" font-size="25" font-weight="700">ASSALA ISKANE</text><text x="42" y="82" fill="#94a3b8" font-family="Arial" font-size="14">BUSINESS MANAGEMENT · WEB &amp; MOBILE</text>
+<rect x="42" y="120" width="816" height="250" rx="16" fill="#0f172a" stroke="#334155"/>
+<rect x="42" y="120" width="170" height="250" rx="16" fill="#172554"/><text x="68" y="158" fill="#e2e8f0" font-family="Arial" font-size="16" font-weight="700">WORKSPACE</text>
+<g fill="#94a3b8" font-family="Arial" font-size="13"><text x="68" y="200">Overview</text><text x="68" y="235">Inventory</text><text x="68" y="270">Transactions</text><text x="68" y="305">Reports</text></g>
+<g fill="#cbd5e1" font-family="Arial" font-size="13"><text x="244" y="155">BUSINESS OVERVIEW</text></g>
+<g><rect x="244" y="174" width="178" height="82" rx="10" fill="#1e293b" stroke="#334155"/><rect x="440" y="174" width="178" height="82" rx="10" fill="#1e293b" stroke="#334155"/><rect x="636" y="174" width="190" height="82" rx="10" fill="#1e293b" stroke="#334155"/>
+<g font-family="Arial"><text x="260" y="200" fill="#94a3b8" font-size="12">INVENTORY</text><text x="260" y="235" fill="#6ee7b7" font-size="25" font-weight="700">Tracking</text><text x="456" y="200" fill="#94a3b8" font-size="12">FINANCIALS</text><text x="456" y="235" fill="#7dd3fc" font-size="25" font-weight="700">Operations</text><text x="652" y="200" fill="#94a3b8" font-size="12">COMMERCE</text><text x="652" y="235" fill="#c4b5fd" font-size="25" font-weight="700">Management</text></g></g>
+<rect x="244" y="275" width="582" height="72" rx="10" fill="#172033" stroke="#334155"/>
+<path d="M268 326l55-18 50 8 58-26 48 10 54-22 60 15 55-17 64 12 55-18" fill="none" stroke="url(#c)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="399" fill="#64748b" font-family="monospace" font-size="12">INVENTORY · FINANCIAL OPERATIONS · MERCHANDISE TRACKING</text>
+</svg>
